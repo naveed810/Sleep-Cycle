@@ -1,4 +1,4 @@
-# 🌙 Sleep Cycle – Sleep Tracking & Management Application
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/84dc8246-54e1-42b4-85ee-9a4e3cd47cae" /># 🌙 Sleep Cycle – Sleep Tracking & Management Application
 
 Sleep Cycle is a web-based application designed to help users monitor and manage their sleep habits. It provides a user-friendly interface with a backend API and database integration.
 
@@ -174,3 +174,7 @@ Database connection settings should be configured using environment variables.
 ## 📄 License
 
 This project is developed for educational and academic purposes.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ad312f6d-d613-436c-b8a4-e0cb97e11077" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/095900b3-16cf-4b14-9fd9-b8d45391aa7e" />
+![Uploading image.png…]()
+
